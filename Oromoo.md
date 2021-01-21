@@ -1,0 +1,2 @@
+# Welcome to the Orooroo wiki!
+## Oromoon uummata afaan hortee Kuush dubbatu kan bahaa fi kaaba baha Afrikaa keessatti argaman keessaa isa guddaadha. Odeeffannoon jiru akka ibsutti, ummanni Oromoo akka hawaasaatti Gaanfa Afrikaa keessa waggoota kuma baay'eedhaaf jiraacha ture (Prouty et al., 1981). Bates (1979) Oromoon sanyiii duriifi jalqabumaa kaasee naannoo kana jiraachaa turedha, tarii uummattoonni naannoo baha Afrikaa kaan baayyen kan irratti erabamani.
